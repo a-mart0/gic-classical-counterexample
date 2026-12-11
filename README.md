@@ -17,7 +17,7 @@ Such a simple operation quickly finds the planted maximum independent set using 
 ## Contents & status
 
   - Paper: Draft and manuscript source for *"A Simple Classical Algorithm for Choi's Explicit GIC Construction".*
-  - Code (in progress): While this algorithm can be demonstrated for small graphs using pen-and-paper, I am currently working on a Python implementation / benchmark script to demonstrate the algorithm for large graphs, verify correctness across instances, and validate a theoretical runtime bound.
+  - Code (in progress): While this algorithm can be demonstrated for small graphs using pen-and-paper, I am currently working on a Python implementation / benchmark script to demonstrate the algorithm for large graphs, verify correctness across instances, and validate the expected runtime bound of $\mathcal{O(N^4).}$
 
 -----
 
